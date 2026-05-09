@@ -1,4 +1,4 @@
-Welcome to the SOAPy wiki!
+Welcome to the SOAPy wiki! If you have any questions about using this tooling or the tradecraft possible, feel free to message me in the Red Team channel of the [BloodHoundGang slack](https://slack.specterops.io). If you have any trouble using this tooling, please submit an issue so I can improve SOAPy. 
 
 # About
 
@@ -30,8 +30,6 @@ The blog detailing the original research largely from an engineering perspective
 A SpecterOps blog detailing new and modern operational guidance for ADWS tradecraft with SOAPy can be found here:
 
 [Make Sure to Use SOAP(y) – An Operators Guide to Stealthy AD Collection Using ADWS - SpecterOps](https://specterops.io/blog/2025/07/25/make-sure-to-use-soapy-an-operators-guide-to-stealthy-ad-collection-using-adws)
-
-If you have any questions about using this tooling or the tradecraft possible, message me on the BloodHoundGang slack. If you have any troubles using this tooling, feel free to submit an issue. 
 
 # Installation
 
