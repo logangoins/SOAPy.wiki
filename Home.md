@@ -1,5 +1,7 @@
 Welcome to the SOAPy wiki!
 
+# About
+
 SOAPy is a Proof of Concept (PoC) utility for conducting offensive interaction with Active Directory Web Services (ADWS) through a SOCKS5 proxy.
 
 SOAPy includes previously undeveloped and original custom python implementations of a collection of Microsoft protocols required for interaction with the ADWS service. This includes but is not limited to: NNS (.NET NegotiateStream Protocol), NMF (.NET Message Framing Protocol), and NBFSE (.NET Binary Format: SOAP Extension).
@@ -30,3 +32,100 @@ A SpecterOps blog detailing new and modern operational guidance for ADWS tradecr
 [Make Sure to Use SOAP(y) – An Operators Guide to Stealthy AD Collection Using ADWS - SpecterOps](https://specterops.io/blog/2025/07/25/make-sure-to-use-soapy-an-operators-guide-to-stealthy-ad-collection-using-adws)
 
 If you have any questions about using this tooling or the tradecraft possible, message me on the BloodHoundGang slack. If you have any troubles using this tooling, feel free to submit an issue. 
+
+# Installation
+
+Install SOAPy via `pipx` (recommended):
+
+```
+┌──(kali㉿LG-kali)-[~]
+└─$ pipx install git+https://github.com/logangoins/SOAPy
+  installed package SOAPy 0.1.0, installed using Python 3.13.9
+  These apps are now globally available
+    - SOAPy
+done! ✨ 🌟 ✨
+
+┌──(kali㉿LG-kali)-[~]
+└─$ SOAPy   
+
+███████╗ ██████╗  █████╗ ██████╗ ██╗   ██╗
+██╔════╝██╔═══██╗██╔══██╗██╔══██╗╚██╗ ██╔╝
+███████╗██║   ██║███████║██████╔╝ ╚████╔╝ 
+╚════██║██║   ██║██╔══██║██╔═══╝   ╚██╔╝  
+███████║╚██████╔╝██║  ██║██║        ██║   
+╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝        ╚═╝  
+
+v1.0.0
+@_logangoins
+github.com/jlevere
+
+usage: SOAPy [-h] [--debug] [-ts] [-nt nthash] [-k] [--users] [--computers] [--groups] [--constrained]
+             [--unconstrained] [--spns] [--asreproastable] [--admins] [--rbcds] [-q query] [-f attr,attr,...]
+             [-dn distinguishedname] [-p] [--rbcd source] [--spn value] [--asrep] [--account account] [--remove]
+             [--addcomputer [MACHINE]] [--computer-pass pass] [--ou ou] [--delete-computer MACHINE]
+             [--disable-account MACHINE] [--shadow-creds ACTION] [--shadow-target TARGET] [--device-id ID]
+             [--cert-filename NAME] [--cert-export TYPE] [--cert-password PASS] [--dns-add FQDN] [--dns-modify FQDN]
+             [--dns-remove FQDN] [--dns-tombstone FQDN] [--dns-resurrect FQDN] [--dns-ip IP] [--ldapdelete]
+             [--allow-multiple] [--ttl TTL] [--tcp]
+             [connection]
+
+Perform AD reconnaissance and post-exploitation through ADWS over SOCKS5
+
+positional arguments:
+  connection            domain/username[:password]@<targetName or address>
+
+...[snip]...
+```
+
+Install SOAPy via `poetry`:
+
+```
+┌──(kali㉿LG-kali)-[~/SOAPy]
+└─$ poetry install
+Creating virtualenv soapy-wEkVNhkE-py3.13 in /home/kali/.cache/pypoetry/virtualenvs
+Updating dependencies
+Resolving dependencies... (3.9s)
+
+Package operations: 31 installs, 0 updates, 0 removals
+
+  - Installing pycparser (3.0)
+
+  ...[snip]...
+
+  - Installing ruff (0.7.4)
+
+Writing lock file
+
+Installing the current project: SOAPy (0.1.0)                                                                                                                
+                                                                                                                        
+┌──(kali㉿LG-kali)-[~/SOAPy]
+└─$ poetry run SOAPy
+
+███████╗ ██████╗  █████╗ ██████╗ ██╗   ██╗
+██╔════╝██╔═══██╗██╔══██╗██╔══██╗╚██╗ ██╔╝
+███████╗██║   ██║███████║██████╔╝ ╚████╔╝ 
+╚════██║██║   ██║██╔══██║██╔═══╝   ╚██╔╝  
+███████║╚██████╔╝██║  ██║██║        ██║   
+╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝        ╚═╝  
+
+v1.0.0
+@_logangoins
+github.com/jlevere
+
+usage: SOAPy [-h] [--debug] [-ts] [-nt nthash] [-k] [--users] [--computers] [--groups] [--constrained]
+             [--unconstrained] [--spns] [--asreproastable] [--admins] [--rbcds] [-q query] [-f attr,attr,...]
+             [-dn distinguishedname] [-p] [--rbcd source] [--spn value] [--asrep] [--account account] [--remove]
+             [--addcomputer [MACHINE]] [--computer-pass pass] [--ou ou] [--delete-computer MACHINE]
+             [--disable-account MACHINE] [--shadow-creds ACTION] [--shadow-target TARGET] [--device-id ID]
+             [--cert-filename NAME] [--cert-export TYPE] [--cert-password PASS] [--dns-add FQDN] [--dns-modify FQDN]
+             [--dns-remove FQDN] [--dns-tombstone FQDN] [--dns-resurrect FQDN] [--dns-ip IP] [--ldapdelete]
+             [--allow-multiple] [--ttl TTL] [--tcp]
+             [connection]
+
+Perform AD reconnaissance and post-exploitation through ADWS over SOCKS5
+
+positional arguments:
+  connection            domain/username[:password]@<targetName or address>
+
+...[snip]...
+```
