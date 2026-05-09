@@ -19,7 +19,7 @@ This includes the following tradecraft at the current time of writing:
 - DNS record additions for authentication coercion primitives
 
 The protocol structure for interacting with ADWS is shown below:
-<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/37034da5-e74e-4701-b4f3-b718df539d3d" />
+![ADWS protocol diagram](https://github.com/user-attachments/assets/37034da5-e74e-4701-b4f3-b718df539d3d)
 
 The blog detailing the original research largely from an engineering perspective can be found here:
 
