@@ -60,13 +60,12 @@ Proxy SOAPy collection through the SOCKS5 proxy running on the Apollo agent usin
 [proxychains] preloading /usr/lib/x86_64-linux-gnu/libproxychains.so.4
 [proxychains] DLL init: proxychains-ng 4.17
 
-███████╗ ██████╗  █████╗ ██████╗ ██╗   ██╗
-██╔════╝██╔═══██╗██╔══██╗██╔══██╗╚██╗ ██╔╝
-███████╗██║   ██║███████║██████╔╝ ╚████╔╝ 
-╚════██║██║   ██║██╔══██║██╔═══╝   ╚██╔╝  
-███████║╚██████╔╝██║  ██║██║        ██║   
-╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝        ╚═╝  
-
+  ____   ___    _    ____        
+ / ___| / _ \  / \  |  _ \ _   _ 
+ \___ \| | | |/ _ \ | |_) | | | |
+  ___) | |_| / ___ \|  __/| |_| |
+ |____/ \___/_/   \_\_|    \__, |
+                           |___/ 
 v1.0.0
 @_logangoins
 github.com/jlevere
@@ -104,9 +103,9 @@ Once this data has been saved, [Matt Creel’s BOFHound project](https://github.
 
                             << @coffeegist | @Tw1sm >>
     
-[19:31:15] INFO     Parsed 13 LDAP objects                                                                                                                                    
+[19:31:15] INFO     Parsed 6011 LDAP objects                                                                                                                                   
 ...[snip]...                                                                                                                        
-[19:31:15] INFO     Parsed 99 ACL relationships                                                                                                                               
+[19:31:15] INFO     Parsed 48118 ACL relationships                                                                                                                               
 [19:31:15] INFO     Created default users                                                                                                                                     
 [19:31:15] INFO     Created default groups                                                                                                                                    
 [19:31:15] INFO     Resolved group memberships                                                                                                                                
