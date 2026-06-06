@@ -1,4 +1,5 @@
-Welcome to the SOAPy wiki! If you have any questions about using this tooling or the tradecraft possible, feel free to message me in the Red Team channel of the [BloodHoundGang slack](https://slack.specterops.io). If you have any trouble using this tooling, please submit an issue so I can improve SOAPy. 
+> [!NOTE]
+> Welcome to the SOAPy wiki! If you have any questions about using this tooling or the tradecraft possible, feel free to message me in the Red Team channel of the [BloodHoundGang slack](https://slack.specterops.io). If you have any trouble using this tooling, please submit an issue so I can improve SOAPy. 
 
 # About
 
